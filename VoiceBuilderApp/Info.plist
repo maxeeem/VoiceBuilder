@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleDisplayName</key>
+    <string>VoiceBuilder</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>VoiceBuilder uses speech recognition so the owner can describe requested app changes by voice.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>VoiceBuilder uses the microphone to capture spoken feature requests.</string>
+</dict>
+</plist>

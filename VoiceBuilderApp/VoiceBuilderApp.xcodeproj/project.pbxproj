@@ -1,0 +1,374 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1BA1BA1BA1BA1BA1BA1BA1B /* VoiceBuilderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1FA1FA1FA1FA1FA1FA1FA1F /* VoiceBuilderApp.swift */; };
+		A2BA2BA2BA2BA2BA2BA2BA2B /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2FA2FA2FA2FA2FA2FA2FA2F /* RootView.swift */; };
+		A3BA3BA3BA3BA3BA3BA3BA3B /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3FA3FA3FA3FA3FA3FA3FA3F /* MainTabView.swift */; };
+		M1BM1BM1BM1BM1BM1BM1BM1B /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = M1FM1FM1FM1FM1FM1FM1FM1F /* AppConfiguration.swift */; };
+		M2BM2BM2BM2BM2BM2BM2BM2B /* FeatureRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = M2FM2FM2FM2FM2FM2FM2FM2F /* FeatureRequest.swift */; };
+		M3BM3BM3BM3BM3BM3BM3BM3B /* JobRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = M3FM3FM3FM3FM3FM3FM3FM3F /* JobRecord.swift */; };
+		S1BS1BS1BS1BS1BS1BS1BS1B /* AppSettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = S1FS1FS1FS1FS1FS1FS1FS1F /* AppSettingsStore.swift */; };
+		S2BS2BS2BS2BS2BS2BS2BS2B /* JobsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = S2FS2FS2FS2FS2FS2FS2FS2F /* JobsStore.swift */; };
+		S3BS3BS3BS3BS3BS3BS3BS3B /* KeychainTokenStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = S3FS3FS3FS3FS3FS3FS3FS3F /* KeychainTokenStore.swift */; };
+		S4BS4BS4BS4BS4BS4BS4BS4B /* AdminAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = S4FS4FS4FS4FS4FS4FS4FS4F /* AdminAuthService.swift */; };
+		S5BS5BS5BS5BS5BS5BS5BS5B /* GitHubAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = S5FS5FS5FS5FS5FS5FS5FS5F /* GitHubAPI.swift */; };
+		S6BS6BS6BS6BS6BS6BS6BS6B /* SpeechRecognitionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = S6FS6FS6FS6FS6FS6FS6FS6F /* SpeechRecognitionService.swift */; };
+		F1BF1BF1BF1BF1BF1BF1BF1B /* SetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1FF1FF1FF1FF1FF1FF1FF1F /* SetupView.swift */; };
+		F2BF2BF2BF2BF2BF2BF2BF2B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2FF2FF2FF2FF2FF2FF2FF2F /* SettingsView.swift */; };
+		F3BF3BF3BF3BF3BF3BF3BF3B /* RequestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3FF3FF3FF3FF3FF3FF3FF3F /* RequestView.swift */; };
+		F4BF4BF4BF4BF4BF4BF4BF4B /* JobsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4FF4FF4FF4FF4FF4FF4FF4F /* JobsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A1FA1FA1FA1FA1FA1FA1FA1F /* VoiceBuilderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceBuilderApp.swift; sourceTree = "<group>"; };
+		A2FA2FA2FA2FA2FA2FA2FA2F /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		A3FA3FA3FA3FA3FA3FA3FA3F /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		M1FM1FM1FM1FM1FM1FM1FM1F /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		M2FM2FM2FM2FM2FM2FM2FM2F /* FeatureRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureRequest.swift; sourceTree = "<group>"; };
+		M3FM3FM3FM3FM3FM3FM3FM3F /* JobRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobRecord.swift; sourceTree = "<group>"; };
+		S1FS1FS1FS1FS1FS1FS1FS1F /* AppSettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettingsStore.swift; sourceTree = "<group>"; };
+		S2FS2FS2FS2FS2FS2FS2FS2F /* JobsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobsStore.swift; sourceTree = "<group>"; };
+		S3FS3FS3FS3FS3FS3FS3FS3F /* KeychainTokenStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainTokenStore.swift; sourceTree = "<group>"; };
+		S4FS4FS4FS4FS4FS4FS4FS4F /* AdminAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminAuthService.swift; sourceTree = "<group>"; };
+		S5FS5FS5FS5FS5FS5FS5FS5F /* GitHubAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitHubAPI.swift; sourceTree = "<group>"; };
+		S6FS6FS6FS6FS6FS6FS6FS6F /* SpeechRecognitionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechRecognitionService.swift; sourceTree = "<group>"; };
+		F1FF1FF1FF1FF1FF1FF1FF1F /* SetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupView.swift; sourceTree = "<group>"; };
+		F2FF2FF2FF2FF2FF2FF2FF2F /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F3FF3FF3FF3FF3FF3FF3FF3F /* RequestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RequestView.swift; sourceTree = "<group>"; };
+		F4FF4FF4FF4FF4FF4FF4FF4F /* JobsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobsView.swift; sourceTree = "<group>"; };
+		I1FI1FI1FI1FI1FI1FI1FI1F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		APPXAPPXAPPXAPPXAPPXAPPX /* VoiceBuilderApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VoiceBuilderApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FWPHFWPHFWPHFWPHFWPHFWPH /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		MAINMAINMAINMAINMAINMAIN = {
+			isa = PBXGroup;
+			children = (
+				GAPPGAPPGAPPGAPPGAPPGAPP /* App */,
+				GMODGMODGMODGMODGMODGMOD /* Models */,
+				GSRVGSRVGSRVGSRVGSRVGSRV /* Services */,
+				GFTRGFTRGFTRGFTRGFTRGFTR /* Features */,
+				PRODPRODPRODPRODPRODPROD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		PRODPRODPRODPRODPRODPROD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				APPXAPPXAPPXAPPXAPPXAPPX /* VoiceBuilderApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		GAPPGAPPGAPPGAPPGAPPGAPP /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A1FA1FA1FA1FA1FA1FA1FA1F /* VoiceBuilderApp.swift */,
+				A2FA2FA2FA2FA2FA2FA2FA2F /* RootView.swift */,
+				A3FA3FA3FA3FA3FA3FA3FA3F /* MainTabView.swift */,
+				I1FI1FI1FI1FI1FI1FI1FI1F /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		GMODGMODGMODGMODGMODGMOD /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				M1FM1FM1FM1FM1FM1FM1FM1F /* AppConfiguration.swift */,
+				M2FM2FM2FM2FM2FM2FM2FM2F /* FeatureRequest.swift */,
+				M3FM3FM3FM3FM3FM3FM3FM3F /* JobRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		GSRVGSRVGSRVGSRVGSRVGSRV /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				S1FS1FS1FS1FS1FS1FS1FS1F /* AppSettingsStore.swift */,
+				S2FS2FS2FS2FS2FS2FS2FS2F /* JobsStore.swift */,
+				S3FS3FS3FS3FS3FS3FS3FS3F /* KeychainTokenStore.swift */,
+				S4FS4FS4FS4FS4FS4FS4FS4F /* AdminAuthService.swift */,
+				S5FS5FS5FS5FS5FS5FS5FS5F /* GitHubAPI.swift */,
+				S6FS6FS6FS6FS6FS6FS6FS6F /* SpeechRecognitionService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		GFTRGFTRGFTRGFTRGFTRGFTR /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				GSETGSETGSETGSETGSETGSET /* Setup */,
+				GADMGADMGADMGADMGADMGADM /* Admin */,
+				GJOBGJOBGJOBGJOBGJOBGJOB /* Jobs */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		GSETGSETGSETGSETGSETGSET /* Setup */ = {
+			isa = PBXGroup;
+			children = (
+				F1FF1FF1FF1FF1FF1FF1FF1F /* SetupView.swift */,
+			);
+			path = Setup;
+			sourceTree = "<group>";
+		};
+		GADMGADMGADMGADMGADMGADM /* Admin */ = {
+			isa = PBXGroup;
+			children = (
+				F2FF2FF2FF2FF2FF2FF2FF2F /* SettingsView.swift */,
+				F3FF3FF3FF3FF3FF3FF3FF3F /* RequestView.swift */,
+			);
+			path = Admin;
+			sourceTree = "<group>";
+		};
+		GJOBGJOBGJOBGJOBGJOBGJOB /* Jobs */ = {
+			isa = PBXGroup;
+			children = (
+				F4FF4FF4FF4FF4FF4FF4FF4F /* JobsView.swift */,
+			);
+			path = Jobs;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TARGTARGTARGTARGTARGTARG /* VoiceBuilderApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = TCLSTCLSTCLSTCLSTCLSTCLS /* Build configuration list for PBXNativeTarget "VoiceBuilderApp" */;
+			buildPhases = (
+				SRCSSRCSSRCSSRCSSRCSSRCS /* Sources */,
+				FWPHFWPHFWPHFWPHFWPHFWPH /* Frameworks */,
+				RSPHRSPHRSPHRSPHRSPHRSPH /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VoiceBuilderApp;
+			productName = VoiceBuilderApp;
+			productReference = APPXAPPXAPPXAPPXAPPXAPPX /* VoiceBuilderApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PROJPROJPROJPROJPROJPROJ /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					TARGTARGTARGTARGTARGTARG = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = PCLSPCLSPCLSPCLSPCLSPCLS /* Build configuration list for PBXProject "VoiceBuilderApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = MAINMAINMAINMAINMAINMAIN;
+			productRefGroup = PRODPRODPRODPRODPRODPROD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TARGTARGTARGTARGTARGTARG /* VoiceBuilderApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		RSPHRSPHRSPHRSPHRSPHRSPH /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		SRCSSRCSSRCSSRCSSRCSSRCS /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1BA1BA1BA1BA1BA1BA1BA1B /* VoiceBuilderApp.swift in Sources */,
+				A2BA2BA2BA2BA2BA2BA2BA2B /* RootView.swift in Sources */,
+				A3BA3BA3BA3BA3BA3BA3BA3B /* MainTabView.swift in Sources */,
+				M1BM1BM1BM1BM1BM1BM1BM1B /* AppConfiguration.swift in Sources */,
+				M2BM2BM2BM2BM2BM2BM2BM2B /* FeatureRequest.swift in Sources */,
+				M3BM3BM3BM3BM3BM3BM3BM3B /* JobRecord.swift in Sources */,
+				S1BS1BS1BS1BS1BS1BS1BS1B /* AppSettingsStore.swift in Sources */,
+				S2BS2BS2BS2BS2BS2BS2BS2B /* JobsStore.swift in Sources */,
+				S3BS3BS3BS3BS3BS3BS3BS3B /* KeychainTokenStore.swift in Sources */,
+				S4BS4BS4BS4BS4BS4BS4BS4B /* AdminAuthService.swift in Sources */,
+				S5BS5BS5BS5BS5BS5BS5BS5B /* GitHubAPI.swift in Sources */,
+				S6BS6BS6BS6BS6BS6BS6BS6B /* SpeechRecognitionService.swift in Sources */,
+				F1BF1BF1BF1BF1BF1BF1BF1B /* SetupView.swift in Sources */,
+				F2BF2BF2BF2BF2BF2BF2BF2B /* SettingsView.swift in Sources */,
+				F3BF3BF3BF3BF3BF3BF3BF3B /* RequestView.swift in Sources */,
+				F4BF4BF4BF4BF4BF4BF4BF4B /* JobsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		PDBGPDBGPDBGPDBGPDBGPDBG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		PRELPRELPRELPRELPRELPREL /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		TDBGTDBGTDBGTDBGTDBGTDBG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.intelligentmachines.voicebuilder;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		TRELTRELTRELTRELTRELTREL /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.intelligentmachines.voicebuilder;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		PCLSPCLSPCLSPCLSPCLSPCLS /* Build configuration list for PBXProject "VoiceBuilderApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				PDBGPDBGPDBGPDBGPDBGPDBG /* Debug */,
+				PRELPRELPRELPRELPRELPREL /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		TCLSTCLSTCLSTCLSTCLSTCLS /* Build configuration list for PBXNativeTarget "VoiceBuilderApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				TDBGTDBGTDBGTDBGTDBGTDBG /* Debug */,
+				TRELTRELTRELTRELTRELTREL /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PROJPROJPROJPROJPROJPROJ /* Project object */;
+}
